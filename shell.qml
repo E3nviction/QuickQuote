@@ -34,6 +34,11 @@ Variants {
             Quote {
                 id: test
             }
+            //Quote {
+            //    quotePath: "joke"
+            //    quoteHeaders: "Accept: application/json"
+            //    quotePage: "https://icanhazdadjoke.com/"
+            //}
         }
     }
 }
